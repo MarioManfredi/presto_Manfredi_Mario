@@ -51,8 +51,8 @@ class ResizeImage implements ShouldQueue
                 base_path('resources/img/watermark.png'),
                 paddingX: 5,
                 paddingY: 5,
-                width: 50,
-                height: 50,
+                width: 70,
+                height: 70,
                 paddingUnit: Unit::Percent
             )
             ->save($destPath);
